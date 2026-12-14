@@ -1,0 +1,6 @@
+# Copy to .dev.vars for `npm run dev` (local only, never commit).
+FIREBASE_SERVICE_ACCOUNT_JSON={"type":"service_account", "...": "paste the whole key on one line"}
+CLOUDINARY_CLOUD_NAME=
+CLOUDINARY_API_KEY=
+CLOUDINARY_API_SECRET=
+CLIENT_ORIGINS=http://localhost:5173,http://localhost:5174
